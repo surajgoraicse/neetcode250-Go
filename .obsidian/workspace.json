@@ -1,0 +1,205 @@
+{
+  "main": {
+    "id": "e974d3ba6e4f48b5",
+    "type": "split",
+    "children": [
+      {
+        "id": "fd25a5e8dc53b34e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "58bd097e303ea92b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "3-stack/16-LRU-cache/index.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "index"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "43c2f32bf4ed055c",
+    "type": "split",
+    "children": [
+      {
+        "id": "dde08cad4e3f9f9c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "12d9af8eeece46ab",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "7f53d107f2a4cf02",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "ddcd48a467b96231",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 248.5
+  },
+  "right": {
+    "id": "7c4638ef92d53fd3",
+    "type": "split",
+    "children": [
+      {
+        "id": "26d2d9b91805eb8c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "01b48f836c3b21d3",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "3-stack/1-baseball-game/index.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for index"
+            }
+          },
+          {
+            "id": "6b5678831be98880",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "3-stack/1-baseball-game/index.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from index"
+            }
+          },
+          {
+            "id": "3a52933b6adee821",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "d91947da8690c603",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "52f9650d07e02aca",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "3-stack/1-baseball-game/index.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of index"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "58bd097e303ea92b",
+  "lastOpenFiles": [
+    "3-stack/16-LRU-cache/go.mod",
+    "3-stack/16-LRU-cache/main.go",
+    "3-stack/16-LRU-cache/cache/cache.go",
+    "3-stack/16-LRU-cache/cache",
+    "3-stack/12-decode-string/index.md",
+    "3-stack/16-LRU-cache/index.md",
+    "3-stack/16-LRU-cache",
+    "temp/cache/cache.go",
+    "temp/cache",
+    "3-stack/6-evaluate-reverse-polish-notation/index.md",
+    "temp/go.mod",
+    "temp/main.go",
+    "temp",
+    "3-stack/7-asteriod-collision/go.mod",
+    "3-stack/5-min-stack/index.md",
+    "3-stack/1-baseball-game/index.md"
+  ]
+}
